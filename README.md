@@ -1,18 +1,16 @@
 <div align="center">
 
-<!-- Космический баннер с чистым заголовком -->
-<img src="https://vercel.app" width="100%" alt="Header Banner" />
+# Привет! Я Frontend-разработчик и UI/UX-дизайнер 👋
 
-<!-- Живая строка с ключевыми направлениями -->
-<img src="https://herokuapp.com" alt="Typing SVG" />
+### Создаю быстрые, автономные веб-приложения в одном файле и минималистичный дизайн без визуального шума
+
+`JavaScript` • `Python` • `C#` • `HTML5` • `CSS3` • `Figma` • `GitHub Pages`
 
 </div>
 
 ---
 
 ### 🌌 О подходе и специализации
-
-Создаю быстрые, продуманные до пикселя цифровые продукты на стыке **веб-разработки** и **минималистичного дизайна**.
 
 <table>
   <tr>
@@ -39,8 +37,6 @@
 
 ### 💎 Архитектурный стандарт моих приложений
 
-> Каждый веб-проект строится по строгой системе правил качества и удобства:
-
 | Принцип | Как это реализовано |
 | :--- | :--- |
 | **🚀 100% Offline-First** | Весь код, логика и стили упакованы в единый `index.html` — приложение мгновенно запускается и работает даже без интернета. |
@@ -52,45 +48,15 @@
 
 ### 🛠 Технологический стек
 
-<div align="center">
-
-#### Языки программирования
-![JavaScript](https://shields.io)
-![Python](https://shields.io)
-![C#](https://shields.io)
-![HTML5](https://shields.io)
-![CSS3](https://shields.io)
-
-#### Дизайн, инструменты и деплой
-![Figma](https://shields.io)
-![Git](https://shields.io)
-![GitHub Pages](https://shields.io)
-![VS Code](https://shields.io)
-
-</div>
-
----
-
-### 📊 Аналитика и активность в GitHub
-
-<div align="center">
-  <img height="175" src="https://vercel.app" alt="GitHub Stats" />
-  <img height="175" src="https://vercel.app" alt="Top Languages" />
-</div>
-
-<br/>
-
-<div align="center">
-  <img src="https://demolab.com" alt="GitHub Streak" />
-</div>
+* **Веб-разработка:** `HTML5` `CSS3` `Vanilla JavaScript (ES6+)` `DOM API` `LocalStorage / IndexedDB`
+* **Языки программирования:** `Python` `C#`
+* **Дизайн и прототипирование:** `Figma` `UI/UX` `Дизайн-системы` `Инфографика (WB / Ozon)`
+* **Инструменты и деплой:** `Git` `GitHub Pages` `VS Code`
 
 ---
 
 <div align="center">
 
-<!-- Космический футер -->
-<img src="https://vercel.app" width="100%" alt="Footer Wave" />
-
-<sub>Чистый код, геометрия и никакой воды 🌌</sub>
+**Чистый код, геометрия и никакой воды 🌌**
 
 </div>
