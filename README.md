@@ -1,32 +1,18 @@
 <div align="center">
 
-<!-- Космический баннер-шапка -->
-<img src="https://vercel.app" width="100%" alt="Bulat Fatykhov Banner" />
+<!-- Космический баннер с чистым заголовком -->
+<img src="https://vercel.app" width="100%" alt="Header Banner" />
 
 <!-- Живая строка с ключевыми направлениями -->
-<a href="https://github.com">
-  <img src="https://herokuapp.com" alt="Typing SVG" />
-</a>
-
-<br/>
-
-<!-- Навигация по репозиториям и профилю -->
-<p align="center">
-  <a href="https://github.com">
-    <img src="https://shields.io" alt="Repositories" />
-  </a>
-  <a href="https://github.io">
-    <img src="https://shields.io" alt="GitHub Pages" />
-  </a>
-</p>
+<img src="https://herokuapp.com" alt="Typing SVG" />
 
 </div>
 
 ---
 
-### 🌌 О себе и философии разработки
+### 🌌 О подходе и специализации
 
-Привет! Я **Булат Фатыхов** из **Казани**. Создаю быстрые, продуманные до пикселя цифровые продукты на стыке **разработки** и **минималистичного дизайна**.
+Создаю быстрые, продуманные до пикселя цифровые продукты на стыке **веб-разработки** и **минималистичного дизайна**.
 
 <table>
   <tr>
@@ -53,7 +39,7 @@
 
 ### 💎 Архитектурный стандарт моих приложений
 
-> Каждый мой веб-проект строится по строгой системе правил качества и удобства:
+> Каждый веб-проект строится по строгой системе правил качества и удобства:
 
 | Принцип | Как это реализовано |
 | :--- | :--- |
@@ -95,7 +81,7 @@
 <br/>
 
 <div align="center">
-  <img src="https://herokuapp.com" alt="GitHub Streak" />
+  <img src="https://demolab.com" alt="GitHub Streak" />
 </div>
 
 ---
@@ -105,6 +91,6 @@
 <!-- Космический футер -->
 <img src="https://vercel.app" width="100%" alt="Footer Wave" />
 
-<sub>Сделано в Казани • Чистый код, геометрия и никакой воды 🌌</sub>
+<sub>Чистый код, геометрия и никакой воды 🌌</sub>
 
 </div>
